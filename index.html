@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Arman Mishra — Software Developer</title>
+  <meta name="description" content="Portfolio of Arman Mishra — software developer. Projects, skills, resume and contact.">
+  <link rel="stylesheet" href="style.css">
+  <meta name="theme-color" content="#0ea5a4">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Arman Mishra — Software Developer">
+  <meta property="og:description" content="Portfolio of Arman Mishra — software developer. Projects, skills, resume and contact.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/001.jpeg">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section id="hero" class="hero">
+      <div class="hero-inner container">
+        <div class="hero-left">
+          <img src="assets/003.png" alt="Portrait of Arman Mishra" class="hero-img" loading="eager">
+        </div>
+        <div class="hero-right">
+          <h1>Hello — I'm <strong>Arman Mishra</strong></h1>
+          <p class="muted">I build accessible, performant web experiences. Currently focused on frontend development, React and progressive web apps.</p>
+          <p class="actions">
+            <a class="cta" href="#contact">Get in touch</a>
+            <a class="resume" href="assets/ArmanMishra_Resume.pdf" download>Download Resume</a>
+          </p>
+          <p class="muted mono">Email: <a href="mailto:armanmishra1512@gmail.com">armanmishra1512@gmail.com</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="container about">
+      <div>
+        <h2>About Me</h2>
+        <p class="muted">I'm a software developer who loves crafting elegant, user-centered solutions. I enjoy learning new frameworks and contributing to open-source. Currently studying modern frontend stacks and improving UI/UX design skills.</p>
+
+        <h3>Skills</h3>
+        <div class="skills">
+          <span class="skill">HTML</span>
+          <span class="skill">CSS</span>
+          <span class="skill">JavaScript</span>
+          <span class="skill">React</span>
+          <span class="skill">Node.js</span>
+          <span class="skill">Git</span>
+        </div>
+
+        <h3 style="margin-top:1.2rem">Tools & Workflow</h3>
+        <p class="muted">VS Code · Git · Chrome DevTools · Figma · NPM · Vite</p>
+      </div>
+
+      <div class="about-photo">
+        <img src="assets/001.jpeg" alt="Arman Mishra smiling" loading="lazy">
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="container projects">
+      <h2>Selected Projects</h2>
+      <div class="project-grid">
+
+        <article class="project reveal-hidden">
+          <img src="assets/003.png" alt="Project screenshot" loading="lazy">
+          <div class="project-body">
+            <h3>Project One — Demo App</h3>
+            <p class="muted">A demo app showcasing interactive UI and responsive design. Built with HTML, CSS and vanilla JS. Accessibility-first and optimized for performance.</p>
+            <p class="project-links"><a href="#" aria-label="Open Project One">Live</a> · <a href="#" aria-label="Source for Project One">Source</a></p>
+          </div>
+        </article>
+
+        <article class="project reveal-hidden">
+          <img src="assets/003.png" alt="Project screenshot" loading="lazy">
+          <div class="project-body">
+            <h3>Project Two — Portfolio Starter</h3>
+            <p class="muted">Starter template for personal portfolios with responsive layouts, semantic markup, and performance considerations.</p>
+            <p class="project-links"><a href="#">Live</a> · <a href="#">Source</a></p>
+          </div>
+        </article>
+
+        <article class="project reveal-hidden">
+          <img src="assets/003.png" alt="Project screenshot" loading="lazy">
+          <div class="project-body">
+            <h3>Project Three — Mini-Game</h3>
+            <p class="muted">An interactive mini-game demonstrating DOM manipulation, game loop and localStorage persistence.</p>
+            <p class="project-links"><a href="#">Live</a> · <a href="#">Source</a></p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="container">
+      <h2>Experience & Education</h2>
+      <div class="timeline">
+        <div class="timeline-item reveal-hidden">
+          <strong>Student — Rungta International Skills University</strong>
+          <div class="muted">Bhilai, Chhattisgarh • 2024 — Present</div>
+          <p class="muted">Focused on computer science coursework, projects and hackathons. Learning web development and AI/ML basics.</p>
+        </div>
+        <div class="timeline-item reveal-hidden">
+          <strong>Open-source Contributor</strong>
+          <div class="muted">Remote • 2024</div>
+          <p class="muted">Contributed fixes and docs to small UI libraries and portfolio templates.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="container">
+      <h2>Contact</h2>
+
+      <div class="contact-card reveal-hidden">
+        <div class="left">
+          <p class="muted">I’m open to internships and collaborative projects.</p>
+
+          <form id="contactForm">
+            <div class="form-row">
+              <input id="name" name="name" placeholder="Your name" required>
+              <input id="email" name="email" type="email" placeholder="you@example.com" required>
+            </div>
+            <div class="form-row">
+              <textarea id="message" name="message" rows="3" placeholder="Short message" required></textarea>
+            </div>
+            <div class="form-row">
+              <button type="submit" class="cta">Send message</button>
+              <span id="formNote" class="muted" aria-live="polite"></span>
+            </div>
+          </form>
+        </div>
+
+        <div class="right">
+          <div style="text-align:right">
+            <div style="font-weight:700">Email</div>
+            <div class="muted">armanmishra1512@gmail.com</div>
+            <div style="height:8px"></div>
+            <div style="font-weight:700">Address</div>
+            <div class="muted">Rungta International Skills University, Bhilai, Chhattisgarh</div>
+          </div>
+        </div>
+      </div>
+
+      <p class="muted">Alternatively you can email me at <a href="mailto:armanmishra1512@gmail.com">armanmishra1512@gmail.com</a></p>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="socials">
+        <a href="#" aria-label="GitHub">GitHub</a>
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+      </div>
+      <div class="muted">&copy; 2025 Arman Mishra .</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
